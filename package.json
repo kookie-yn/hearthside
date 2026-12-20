@@ -1,0 +1,12 @@
+{
+  "name": "hearthside",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A fireplace where friends hang their own stockings and leave text, photos and voice notes.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

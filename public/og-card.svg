@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e182b"/><stop offset="0.62" stop-color="#263754"/><stop offset="1" stop-color="#2b1d18"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="72%" r="62%">
+      <stop offset="0" stop-color="#ff9c42" stop-opacity="0.62"/><stop offset="0.48" stop-color="#d9612a" stop-opacity="0.2"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brick" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#795048"/><stop offset="1" stop-color="#462626"/>
+    </linearGradient>
+    <pattern id="bricks" width="76" height="38" patternUnits="userSpaceOnUse">
+      <rect width="76" height="38" fill="url(#brick)"/>
+      <path d="M0 19 H76 M38 0 V19 M0 0 V19 M76 19 V38 M19 19 V38 M57 19 V38" stroke="#2a1717" stroke-width="3" opacity="0.85"/>
+      <path d="M2 3 H34 M40 22 H72" stroke="#b5816c" stroke-width="2" opacity="0.18"/>
+    </pattern>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b57e4a"/><stop offset="0.5" stop-color="#80512f"/><stop offset="1" stop-color="#432817"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ff5a18"/><stop offset="0.55" stop-color="#ffab35"/><stop offset="1" stop-color="#ffe89b"/>
+    </linearGradient>
+    <radialGradient id="fireGlow" cx="50%" cy="62%" r="60%">
+      <stop offset="0" stop-color="#ffd06a" stop-opacity="0.95"/><stop offset="1" stop-color="#ff6a22" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1120" stop-opacity="0"/><stop offset="0.45" stop-color="#0a1120" stop-opacity="0.82"/><stop offset="1" stop-color="#0a1120" stop-opacity="0.97"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="tiny"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#wall)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <g transform="translate(54 64)">
+    <rect width="196" height="212" rx="10" fill="#0b1427" stroke="#5b6980" stroke-width="12"/>
+    <rect x="10" y="10" width="176" height="192" fill="#24446f"/>
+    <circle cx="140" cy="50" r="19" fill="#f7f1d6" opacity="0.95"/>
+    <g fill="#eaf2ff" opacity="0.85">
+      <circle cx="42" cy="52" r="3"/><circle cx="92" cy="92" r="4"/><circle cx="158" cy="126" r="3"/>
+      <circle cx="56" cy="160" r="4"/><circle cx="126" cy="182" r="3"/><circle cx="172" cy="66" r="2"/>
+    </g>
+    <path d="M98 0 V212 M0 106 H196" stroke="#5b6980" stroke-width="10"/>
+  </g>
+
+  <g transform="translate(1010 40) scale(0.62)" opacity="0.75" filter="url(#soft)">
+    <path d="M150 620 L60 620 L110 500 L45 500 L110 380 L55 380 L150 220 L245 380 L190 380 L255 500 L190 500 L240 620 Z" fill="#1d5a43"/>
+    <path d="M190 620 H110 V680 H190 Z" fill="#3a2a20"/>
+    <circle cx="150" cy="204" r="18" fill="#ffe08a"/>
+    <circle cx="105" cy="520" r="9" fill="#e4584c"/><circle cx="215" cy="450" r="8" fill="#f2c85a"/>
+  </g>
+
+  <g transform="translate(300 96)">
+    <rect width="600" height="420" rx="10" fill="url(#bricks)"/>
+    <rect x="40" y="42" width="520" height="378" fill="#33201e" opacity="0.55"/>
+    <rect x="92" y="118" width="416" height="280" rx="20" fill="#160e0d"/>
+    <ellipse cx="300" cy="330" rx="210" ry="150" fill="url(#fireGlow)"/>
+    <g transform="translate(300 386)">
+      <rect x="-116" y="-14" width="232" height="28" rx="14" fill="#4a2b1c" transform="rotate(-7)"/>
+      <rect x="-110" y="-10" width="220" height="22" rx="11" fill="#603923" transform="rotate(8)"/>
+      <path d="M0 0 C-52 -46 -24 -86 -6 -116 C0 -80 30 -86 34 -126 C70 -80 74 -34 44 0 Z" fill="url(#flame)"/>
+      <path d="M-62 2 C-90 -28 -74 -62 -56 -80 C-54 -50 -34 -50 -32 -74 C-8 -38 -14 -6 -30 2 Z" fill="url(#flame)" opacity="0.9"/>
+      <path d="M62 2 C90 -28 74 -62 56 -80 C54 -50 34 -50 32 -74 C8 -38 14 -6 30 2 Z" fill="url(#flame)" opacity="0.9"/>
+      <path d="M0 -6 C-18 -34 -6 -60 2 -78 C10 -52 26 -44 22 -20 C19 -8 10 -2 0 -6 Z" fill="#fff2b4"/>
+    </g>
+    <rect x="-24" y="-34" width="648" height="42" rx="9" fill="url(#wood)"/>
+    <path d="M-14 -27 H614" stroke="#d29a61" stroke-width="4" opacity="0.5"/>
+    <path d="M-14 -30 Q90 -56 200 -32 Q300 -10 400 -32 Q510 -56 614 -30" stroke="#245f42" stroke-width="13" fill="none" stroke-linecap="round"/>
+    <g fill="#ffe7a5">
+      <circle cx="20" cy="-39" r="6"/><circle cx="100" cy="-45" r="6"/><circle cx="180" cy="-39" r="6"/>
+      <circle cx="420" cy="-39" r="6"/><circle cx="500" cy="-45" r="6"/><circle cx="580" cy="-39" r="6"/>
+    </g>
+    <g fill="#fff4c8" opacity="0.5" filter="url(#tiny)">
+      <circle cx="20" cy="-39" r="15"/><circle cx="180" cy="-39" r="15"/><circle cx="420" cy="-39" r="15"/><circle cx="580" cy="-39" r="15"/>
+    </g>
+    <g transform="translate(24 -20) scale(0.58)">
+      <path d="M0 -44 Q0 -74 22 -74 Q44 -74 44 -44" stroke="#d8c5a4" stroke-width="14" fill="none"/>
+      <path d="M-8 -34 H108 V0 H-8 Z" fill="#fbf3e4"/>
+      <path d="M0 0 H100 V104 Q100 130 126 138 L188 138 Q224 138 224 172 Q224 206 188 206 H36 Q0 206 0 166 Z" fill="#bc3540"/>
+      <circle cx="202" cy="188" r="22" fill="#fbf3e4"/>
+    </g>
+    <g transform="translate(238 -20) scale(0.58)">
+      <path d="M0 -44 Q0 -74 22 -74 Q44 -74 44 -44" stroke="#d8c5a4" stroke-width="14" fill="none"/>
+      <path d="M-8 -34 H108 V0 H-8 Z" fill="#efe3ce"/>
+      <path d="M0 0 H100 V104 Q100 130 126 138 L188 138 Q224 138 224 172 Q224 206 188 206 H36 Q0 206 0 166 Z" fill="#245c43"/>
+      <g stroke="#d6e7c8" stroke-width="7" opacity="0.6"><path d="M12 0 V130 M62 0 V130 M0 52 H100 M0 100 H100"/></g>
+      <circle cx="202" cy="188" r="22" fill="#efe3ce"/>
+    </g>
+    <g transform="translate(452 -20) scale(0.58)">
+      <path d="M0 -44 Q0 -74 22 -74 Q44 -74 44 -44" stroke="#d8c5a4" stroke-width="14" fill="none"/>
+      <path d="M-8 -34 H108 V0 H-8 Z" fill="#eaf5fc"/>
+      <path d="M0 0 H100 V104 Q100 130 126 138 L188 138 Q224 138 224 172 Q224 206 188 206 H36 Q0 206 0 166 Z" fill="#bad6ea"/>
+      <g stroke="#fff" stroke-width="4"><path d="M50 22 V84 M19 53 H81 M28 31 L72 75 M72 31 L28 75"/></g>
+      <circle cx="202" cy="188" r="22" fill="#eaf5fc"/>
+    </g>
+    <rect x="-36" y="392" width="672" height="28" rx="8" fill="#a29888"/>
+  </g>
+
+  <rect y="352" width="1200" height="278" fill="url(#fade)"/>
+  <text x="72" y="474" font-family="Georgia, 'Times New Roman', serif" font-size="70" font-weight="bold" fill="#f7efe2">{{TITLE}}</text>
+  <text x="76" y="524" font-family="'Segoe UI', Arial, sans-serif" font-size="28" fill="#e8bf6a">{{SUBTITLE}}</text>
+  <g transform="translate(76 552)">
+    <rect width="{{BADGE_W}}" height="40" rx="20" fill="rgba(232,191,106,0.14)" stroke="rgba(232,191,106,0.4)" stroke-width="2"/>
+    <circle cx="22" cy="20" r="6" fill="#e8bf6a"/>
+    <text x="38" y="27" font-family="'Segoe UI', Arial, sans-serif" font-size="19" fill="#ffdb9a">{{COUNT}}</text>
+  </g>
+  <text x="1128" y="590" text-anchor="end" font-family="Georgia, serif" font-size="24" fill="#9aa9bf" opacity="0.8">hearthside</text>
+</svg>

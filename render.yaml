@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: hearthside
+    runtime: docker
+    plan: starter
+    healthCheckPath: /
+    disk:
+      name: hearthside-data
+      mountPath: /app/persist
+      sizeGB: 1
+    envVars:
+      - key: DATA_ROOT
+        value: /app/persist
